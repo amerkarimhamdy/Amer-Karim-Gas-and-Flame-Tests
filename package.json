@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-gas-and-flame-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gas and flame tests by Amer Karim: naming a gas from the test it passes, and a metal ion from the colour of its flame",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
